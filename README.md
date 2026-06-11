@@ -1,4 +1,6 @@
 # Module 2 Assignment: Salary Function
+https://github.com/gwiraw/Salary_Function-.git
+
 
 ## Overview
 
@@ -338,7 +340,7 @@ Display employee information
 
 ---
 
-## Author
+## Gwira Wadzanai
 
 Module 2 Assignment
 
